@@ -13,12 +13,12 @@
   "method": "Crossref works for ISSN 0001-8392, 1930-3815 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "totals": {
    "in_scope": 3,
@@ -40,16 +40,16 @@
   "method": "Crossref works for ISSN 0001-4273, 1948-0989 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 0
+   "in_scope": 0,
+   "pulled": 1
   },
   "totals": {
    "in_scope": 2,
-   "pulled": 6
+   "pulled": 7
   },
   "latest_in_scope_at": "2026-11-18"
  },
@@ -67,12 +67,12 @@
   "method": "Crossref works for ISSN 0363-7425, 1930-3807 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "totals": {
    "in_scope": 0,
@@ -94,16 +94,16 @@
   "method": "Crossref works for ISSN 1047-7039, 1526-5455 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 2
   },
   "totals": {
    "in_scope": 3,
-   "pulled": 16
+   "pulled": 18
   },
   "latest_in_scope_at": "2026-11-10"
  },
@@ -121,16 +121,16 @@
   "method": "Crossref works for ISSN 0143-2095, 1097-0266 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 0,
+   "pulled": 2
   },
   "totals": {
    "in_scope": 3,
-   "pulled": 10
+   "pulled": 12
   },
   "latest_in_scope_at": "2026-11-18"
  },
@@ -148,18 +148,18 @@
   "method": "Crossref works for ISSN 0025-1909, 1526-5501 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 2,
-   "pulled": 15
+   "pulled": 16
   },
   "totals": {
-   "in_scope": 9,
-   "pulled": 82
+   "in_scope": 11,
+   "pulled": 98
   },
-  "latest_in_scope_at": "2026-11-25"
+  "latest_in_scope_at": "2026-11-30"
  },
  {
   "slug": "asr",
@@ -175,12 +175,12 @@
   "method": "Crossref works for ISSN 0003-1224, 1939-8271 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 2
+   "in_scope": 0,
+   "pulled": 0
   },
   "totals": {
    "in_scope": 3,
@@ -202,7 +202,7 @@
   "method": "Crossref works for ISSN 0002-9602, 1537-5390 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -211,7 +211,7 @@
   },
   "totals": {
    "in_scope": 0,
-   "pulled": 12
+   "pulled": 13
   },
   "latest_in_scope_at": null
  },
@@ -229,16 +229,16 @@
   "method": "Crossref works for ISSN 0002-8282, 1944-7981 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 12
   },
   "totals": {
    "in_scope": 3,
-   "pulled": 19
+   "pulled": 31
   },
   "latest_in_scope_at": "2026-10-01"
  },
@@ -256,16 +256,16 @@
   "method": "Crossref works for ISSN 0033-5533, 1531-4650 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
+   "in_scope": 0,
    "pulled": 2
   },
   "totals": {
    "in_scope": 3,
-   "pulled": 12
+   "pulled": 14
   },
   "latest_in_scope_at": "2026-11-24"
  },
@@ -283,16 +283,16 @@
   "method": "Crossref works for ISSN 0022-3808, 1537-534X (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 4
+   "pulled": 2
   },
   "totals": {
    "in_scope": 0,
-   "pulled": 14
+   "pulled": 16
   },
   "latest_in_scope_at": null
  },
@@ -310,16 +310,16 @@
   "method": "Crossref works for ISSN 0034-6527, 1467-937X (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 3
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 17
+   "pulled": 18
   },
   "latest_in_scope_at": "2026-11-13"
  },
@@ -337,12 +337,12 @@
   "method": "Crossref works for ISSN 0012-9682, 1468-0262 (journal-article type) created within the run window; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 13
+   "in_scope": 0,
+   "pulled": 0
   },
   "totals": {
    "in_scope": 1,
@@ -363,18 +363,18 @@
   "method": "Crossref works for ISSN 0883-9026 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 2,
+   "pulled": 3
   },
   "totals": {
-   "in_scope": 8,
-   "pulled": 11
+   "in_scope": 10,
+   "pulled": 14
   },
-  "latest_in_scope_at": "2027-01-01"
+  "latest_in_scope_at": "2027-03-01"
  },
  {
   "slug": "etp",
@@ -390,18 +390,18 @@
   "method": "Crossref works for ISSN 1042-2587, 1540-6520 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 2,
+   "pulled": 3
   },
   "totals": {
-   "in_scope": 4,
-   "pulled": 6
+   "in_scope": 6,
+   "pulled": 9
   },
-  "latest_in_scope_at": "2026-11-20"
+  "latest_in_scope_at": "2026-12-02"
  },
  {
   "slug": "sej",
@@ -417,16 +417,16 @@
   "method": "Crossref works for ISSN 1932-4391, 1932-443X (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
+   "in_scope": 0,
    "pulled": 1
   },
   "totals": {
    "in_scope": 18,
-   "pulled": 25
+   "pulled": 26
   },
   "latest_in_scope_at": "2026-11-24"
  },
@@ -444,16 +444,16 @@
   "method": "Crossref works for ISSN 0149-2063, 1557-1211 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 6
+   "in_scope": 0,
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 13
+   "pulled": 14
   },
   "latest_in_scope_at": "2026-11-25"
  },
@@ -471,16 +471,16 @@
   "method": "Crossref works for ISSN 0022-2380, 1467-6486 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 3
   },
   "totals": {
    "in_scope": 2,
-   "pulled": 27
+   "pulled": 30
   },
   "latest_in_scope_at": "2026-11-05"
  },
@@ -498,12 +498,12 @@
   "method": "Crossref works for ISSN 0170-8406, 1741-3044 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 2
+   "pulled": 0
   },
   "totals": {
    "in_scope": 0,
@@ -524,18 +524,18 @@
   "method": "Crossref works for ISSN 0048-7333 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 0,
+   "in_scope": 1,
    "pulled": 3
   },
   "totals": {
-   "in_scope": 3,
-   "pulled": 28
+   "in_scope": 4,
+   "pulled": 31
   },
-  "latest_in_scope_at": "2027-01-01"
+  "latest_in_scope_at": "2027-03-01"
  },
  {
   "slug": "stratsci",
@@ -551,16 +551,16 @@
   "method": "Crossref works for ISSN 2333-2050, 2333-2077 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 2
+   "pulled": 3
   },
   "latest_in_scope_at": "2026-11-13"
  },
@@ -578,16 +578,16 @@
   "method": "Crossref works for ISSN 1941-6520, 1941-6067 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 5
+   "pulled": 6
   },
   "latest_in_scope_at": "2026-09-29"
  },
@@ -604,12 +604,12 @@
   "method": "Crossref works for ISSN 2168-1007 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 0,
+   "pulled": 0
   },
   "totals": {
    "in_scope": 2,
@@ -631,16 +631,16 @@
   "method": "Crossref works for ISSN 0021-9010, 1939-1854 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 11
+   "pulled": 12
   },
   "latest_in_scope_at": "2026-11-05"
  },
@@ -657,7 +657,7 @@
   "method": "Crossref works for ISSN 0749-5978 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -684,16 +684,16 @@
   "method": "Crossref works for ISSN 0276-7783, 2162-9730 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 2
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 17
+   "pulled": 19
   },
   "latest_in_scope_at": "2026-08-03"
  },
@@ -711,12 +711,12 @@
   "method": "Crossref works for ISSN 1047-7047, 1526-5536 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "totals": {
    "in_scope": 2,
@@ -738,12 +738,12 @@
   "method": "Crossref works for ISSN 0037-7732, 1534-7605 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "totals": {
    "in_scope": 1,
@@ -765,7 +765,7 @@
   "method": "Crossref works for ISSN 0360-0572, 1545-2115 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -791,7 +791,7 @@
   "method": "Crossref works for ISSN 2330-6696 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -818,7 +818,7 @@
   "method": "Crossref works for ISSN 1475-1461, 1475-147X (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -845,12 +845,12 @@
   "method": "Crossref works for ISSN 2640-205X, 2640-2068 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 9
+   "pulled": 0
   },
   "totals": {
    "in_scope": 0,
@@ -872,7 +872,7 @@
   "method": "Crossref works for ISSN 1945-7782, 1945-7790 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -899,7 +899,7 @@
   "method": "Crossref works for ISSN 0895-3309, 1944-7965 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -926,15 +926,15 @@
   "method": "Crossref works for ISSN 0734-306X, 1537-5307 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 0,
+   "in_scope": 1,
    "pulled": 0
   },
   "totals": {
-   "in_scope": 4,
+   "in_scope": 5,
    "pulled": 25
   },
   "latest_in_scope_at": "2026-11-17"
@@ -953,7 +953,7 @@
   "method": "Crossref works for ISSN 0034-6535, 1530-9142 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -980,16 +980,16 @@
   "method": "Crossref works for ISSN 0022-1082, 1540-6261 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 3
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 19
+   "pulled": 22
   },
   "latest_in_scope_at": "2026-10-08"
  },
@@ -1006,7 +1006,7 @@
   "method": "Crossref works for ISSN 0304-405X (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -1015,7 +1015,7 @@
   },
   "totals": {
    "in_scope": 0,
-   "pulled": 22
+   "pulled": 26
   },
   "latest_in_scope_at": null
  },
@@ -1033,16 +1033,16 @@
   "method": "Crossref works for ISSN 0893-9454, 1465-7368 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 3
+   "pulled": 1
   },
   "totals": {
    "in_scope": 1,
-   "pulled": 13
+   "pulled": 14
   },
   "latest_in_scope_at": "2026-10-06"
  },
@@ -1059,16 +1059,16 @@
   "method": "Crossref works for ISSN 2397-3374 (journal-article type) created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 9
+   "pulled": 2
   },
   "totals": {
    "in_scope": 2,
-   "pulled": 39
+   "pulled": 41
   },
   "latest_in_scope_at": "2026-10-26"
  },
@@ -1086,18 +1086,18 @@
   "method": "Crossref works for ISSN 0921-898X, 1573-0913 (journal-article type) created within the run window; keyword-gated (min score 5).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 2,
-   "pulled": 5
+   "in_scope": 3,
+   "pulled": 4
   },
   "totals": {
-   "in_scope": 7,
-   "pulled": 16
+   "in_scope": 10,
+   "pulled": 20
   },
-  "latest_in_scope_at": "2026-11-23"
+  "latest_in_scope_at": "2026-12-01"
  },
  {
   "slug": "wox",
@@ -1113,7 +1113,7 @@
   "method": "Crossref works for ISSN 0730-8884, 1552-8464 (journal-article type) created within the run window; keyword-gated (min score 5).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -1140,16 +1140,16 @@
   "method": "Crossref works for ISSN 0028-0836, 1476-4687 (journal-article type) created within the run window; keyword-gated (min score 5).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 93
+   "pulled": 69
   },
   "totals": {
    "in_scope": 0,
-   "pulled": 673
+   "pulled": 742
   },
   "latest_in_scope_at": null
  },
@@ -1167,16 +1167,16 @@
   "method": "Crossref works for ISSN 0036-8075, 1095-9203 (journal-article type) created within the run window; keyword-gated (min score 5).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 37
+   "pulled": 32
   },
   "totals": {
    "in_scope": 0,
-   "pulled": 322
+   "pulled": 354
   },
   "latest_in_scope_at": null
  },
@@ -1194,16 +1194,16 @@
   "method": "Crossref works for ISSN 0027-8424, 1091-6490 (journal-article type) created within the run window; keyword-gated (min score 5).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 101
+   "pulled": 59
   },
   "totals": {
    "in_scope": 2,
-   "pulled": 817
+   "pulled": 876
   },
   "latest_in_scope_at": "2026-11-16"
  },
@@ -1218,18 +1218,18 @@
   "method": "Google Sheet of SSRN and Google Scholar alert emails, resolved via Crossref by DOI or title; every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 0,
-   "pulled": 0
+   "in_scope": 1,
+   "pulled": 1
   },
   "totals": {
-   "in_scope": 2,
-   "pulled": 4
+   "in_scope": 3,
+   "pulled": 5
   },
-  "latest_in_scope_at": "2026-10-25"
+  "latest_in_scope_at": "2026-11-28"
  },
  {
   "slug": "socarxiv",
@@ -1242,18 +1242,18 @@
   "method": "OSF preprints API for provider socarxiv, created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 6,
-   "pulled": 123
+   "in_scope": 8,
+   "pulled": 134
   },
   "totals": {
-   "in_scope": 54,
-   "pulled": 983
+   "in_scope": 62,
+   "pulled": 1117
   },
-  "latest_in_scope_at": "2026-11-25"
+  "latest_in_scope_at": "2026-12-03"
  },
  {
   "slug": "nep-ent",
@@ -1266,7 +1266,7 @@
   "method": "RePEc NEP report nep-ent RSS feed (latest issue); every paper is classified.",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -1290,7 +1290,7 @@
   "method": "Crossref works with DOI prefix 10.3386 created within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
@@ -1314,18 +1314,18 @@
   "method": "arXiv API query `cat:econ.GN` sorted by submission date within the run window; keyword-gated (min score 2).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 3,
-   "pulled": 25
+   "in_scope": 5,
+   "pulled": 43
   },
   "totals": {
-   "in_scope": 20,
-   "pulled": 217
+   "in_scope": 25,
+   "pulled": 260
   },
-  "latest_in_scope_at": "2026-11-23"
+  "latest_in_scope_at": "2026-11-30"
  },
  {
   "slug": "arxiv-ai-work",
@@ -1338,17 +1338,17 @@
   "method": "arXiv API query `(cat:cs.AI OR cat:cs.HC OR cat:cs.CL) AND (abs:\"labor market\" OR abs:workers OR abs:occupations OR abs:entrepreneurs OR abs:\"knowledge work\" OR abs:productivity OR abs:hiring OR abs:workplace OR abs:\"future of work\")` sorted by submission date within the run window; keyword-gated (min score 10).",
   "notes": null,
   "enabled": true,
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_status": "ok",
   "last_error": null,
   "last_run": {
-   "in_scope": 3,
-   "pulled": 112
+   "in_scope": 2,
+   "pulled": 120
   },
   "totals": {
-   "in_scope": 19,
-   "pulled": 953
+   "in_scope": 21,
+   "pulled": 1073
   },
-  "latest_in_scope_at": "2026-11-23"
+  "latest_in_scope_at": "2026-11-27"
  }
 ]

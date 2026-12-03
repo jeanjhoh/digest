@@ -207,6 +207,35 @@
     "in_scope": 26,
     "est_cost_usd": 0.2564
    }
+  },
+  {
+   "number": 8,
+   "key": "2026-W49",
+   "window_start": "2026-11-25T19:48:44Z",
+   "cutoff_at": "2026-12-03T12:20:54Z",
+   "created_at": "2026-12-03T12:20:54Z",
+   "counts": {
+    "in_scope": 27,
+    "recommended": 11,
+    "by_set": {
+     "entrepreneurship": 12,
+     "ai_work": 12,
+     "orgs_inequality": 10
+    },
+    "by_category": {
+     "economics_journal": 1,
+     "management_journal": 10,
+     "alert": 1,
+     "preprint": 15
+    }
+   },
+   "run_status": "success",
+   "run_errors": [],
+   "stats": {
+    "seen": 671,
+    "in_scope": 27,
+    "est_cost_usd": 0.269
+   }
   }
  ]
 }

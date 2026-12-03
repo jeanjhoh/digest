@@ -1,0 +1,1070 @@
+{
+ "number": 8,
+ "cutoff": "2026-12-03",
+ "window_start": "2026-11-25",
+ "generated_at": "2026-12-03T12:24:49Z",
+ "articles": [
+  {
+   "canonical_key": "arxiv:2611.38336",
+   "title": "Before a Human Reads the Name: How Identity Cues on Matched Résumés Shape LLM Hiring Decisions",
+   "authors": [
+    "Maimouna Eulali Keita",
+    "Abdulaziz Alhamadani",
+    "Sami El Yaagoubi",
+    "Shailik Sarkar",
+    "Lulwah AlKulaib",
+    "Jianfeng He",
+    "William Mizer",
+    "Samuel Gerken",
+    "Lucas Batista",
+    "Jatin Chintalapudi"
+   ],
+   "venue": "arXiv cs.CL",
+   "source_slug": "arxiv-ai-work",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.38336",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.38336",
+   "paper_url": "https://arxiv.org/pdf/2611.38336v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.38336v1",
+   "published_at": "2026-11-27",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work",
+    "orgs_inequality"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "ai_work:large language model, llm, llms, job",
+    "orgs_inequality:gender gap, hiring, race, gender"
+   ],
+   "recommended": true,
+   "note": "Audit of five LLMs on matched résumés; gender and race cues shift salary estimates and recommendations in hiring.",
+   "abstract": "Hiring decisions determine a candidate's opportunities and pay, but they can change when a résumé reveals gender, race or background, even with identical qualifications. Studies of large language models (LLMs) in hiring often vary a narrower set of identity cues, examine one hiring output or fix the evaluator role, and report differing patterns of advantage. We simulate a human-resources (HR) workflow from résumé to recommendation: 2,484 anonymized résumés are each completed into twelve versions (two genders by six groups) with identical work history, education and skills, so that only constructed demographic-associated presentation cues differ (name and honorific, pronouns, an affiliation and language clause, and gender-coded descriptors). Five LLMs read every version as a regular recruiter or a senior HR expert, estimate a salary, recommend jobs and write a rationale. Under the entire-profile instruction, the male version has the higher mean estimated salary in all ten model-persona panels, by 0.98% to 2.82% of the female mean, and in every race within them; the gap survives 48 specifications. With identical descriptors in both versions (300 résumés), the male-associated identity header (name, honorific and pronouns) raises the estimate in three of four models for the regular recruiter and in one of four for the senior HR expert, and male-coded rather than female-coded descriptors raise it in all eight model-persona cases; where the identity-header effect is statistically detectable, it accounts for roughly a third to three fifths of the gap. Rationales give female versions more Warmth and fewer Agency adjectives; these differences largely follow the injected descriptors, while identity-header effects on these measures are rarely significant. Both personas show the gap; race differences are less consistent across models than the gender gap.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1287/mnsc.2025.04559",
+   "title": "Echoes of Discord: The Effects of Global Conflicts and Disputes on Entrepreneurship",
+   "authors": [
+    "Astrid Marinoni"
+   ],
+   "venue": "Management Science",
+   "source_slug": "mnsc",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1287/mnsc.2025.04559",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1287/mnsc.2025.04559",
+   "paper_url": "https://doi.org/10.1287/mnsc.2025.04559",
+   "pdf_url": null,
+   "published_at": "2026-11-26",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship",
+    "orgs_inequality"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, founder, start-up, new venture",
+    "orgs_inequality:immigrant, firm"
+   ],
+   "recommended": true,
+   "note": "UK start-up data show geopolitical conflicts reduce mixed-nationality immigrant founding teams; social ties buffer effect.",
+   "abstract": "Mixed-nationality founding teams bring together heterogeneous, hard-to-replicate bundles of human capital and country-specific ties through their cross-national networks, providing a distinctive foundation for building successful ventures. Yet these connections may be vulnerable to nonmarket shocks. This study examines whether geopolitical conflicts and disputes between the countries of origin of immigrant founders affect the formation of new ventures. Leveraging data on the founders of start-ups established in Great Britain and global information on conflicts and disputes, I find that such tensions reduce the likelihood that nationals of hostile countries cofound firms together. The evidence is more consistent with social mechanisms and, particularly, the erosion of interpersonal relationships than with diminished access to cross-country resources or the loss of entrepreneurial opportunities. Start-ups of both low and high quality are affected, including in sectors that depend heavily on skilled human capital, such as high-tech and business services. The negative effect is substantially attenuated for nationality pairs that are heavily colocated across local areas and for founders with prior social exposure to individuals from the opposing nationality, indicating that interpersonal ties can buffer against geopolitical shocks. Conflicts do not affect the exit of existing firms, and the decline in mixed-nationality entrepreneurship is not offset by alternative team configurations such as solo ventures or those formed with conationals, natives, or individuals from third-party countries. This paper was accepted by Alfonso Gambardella, business strategy. Funding: I gratefully acknowledge funding from the Institute for Leadership and Social Impact at Georgia Institute of Technology. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.04559 .",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/rwf5c_v1",
+   "title": "More than usage: Expanding socioeconomic inequality in access to remote work after COVID-19 in Japan",
+   "authors": [
+    "Ryota Mugiyama",
+    "Kyoko Komatsu"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/rwf5c_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/rwf5c_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/rwf5c_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "orgs_inequality"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "orgs_inequality:inequality, socioeconomic, workplace"
+   ],
+   "recommended": true,
+   "note": "Japanese panel data on class and education gaps in access to remote work after COVID-19; workplace inequality.",
+   "abstract": "Since the COVID-19 outbreak, there has been renewed interest in remote work. While socioeconomic gap in remote work usage is well-studied, little is known about a key underlying aspect of inequality: access to remote work. Using Japanese panel data from January 2020 to 2024, this study examines the evolution of class and education gaps in access, distinguishing between active use (“access and use”) and potential use (“access but non-use”) among access. Results show that higher-class and more-educated workers experienced a greater increase in “access and use,” a trend that peaked mid-pandemic. In addition, while the class gap in “access but non-use” grew steadily, the education gap did not. While task differences partially explain the increased class gap in “access and use,” they do not explain the remaining education or class gaps. The findings suggest that formal access has become an institutionalized workplace policy and an established benefit for advantaged workers.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2612.00544",
+   "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+   "authors": [
+    "Sahiba Chopra"
+   ],
+   "venue": "arXiv cs.AI",
+   "source_slug": "arxiv-econ-gn",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2612.00544",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2612.00544",
+   "paper_url": "https://arxiv.org/pdf/2612.00544v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.00544v1",
+   "published_at": "2026-11-30",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "ai_work:generative ai, ai, labor"
+   ],
+   "recommended": true,
+   "note": "GitHub data and pre-registered experiment on AI-assisted code receiving less review effort; collaborative work and effort inference.",
+   "abstract": "Generative AI helps individuals produce more, and sometimes better, work, yet realizing the value of those contributions often depends on the effort others invest in reviewing and developing them. Because creator effort is rarely observable, reviewers infer it from the work before deciding how much review effort to reciprocate. I argue that AI creates effort opacity by making the traces of effort in work less informative, leading reviewers to reciprocate less through review. Departing from questions about whether AI-assisted work is judged favorably, this paper asks whether AI-assisted work can attract the review effort it needs to be developed. Using a custom AI classifier on code from top GitHub projects with over 1 million stars and 2 million downstream dependencies, I find that AI-assisted work receives 25% less detailed feedback and is 30 percentage points more likely to be rejected, even after controlling for code quality. A pre-registered study with software developers tests the effort opacity mechanism. Holding the underlying code constant, I vary AI disclosure and visible evidence of contributor effort. Making substantial creator effort legible increases review priority even when AI assistance is disclosed. Perceived contributor effort is the only measured mediator with a statistically significant indirect effect. These findings show that by making effort harder to infer from the work itself, technology can reduce the reciprocal review needed to develop and integrate valuable work.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/skjq7_v1",
+   "title": "Options in the Loop: How Artificial Intelligence Reshapes the Real Options Logic of Entrepreneurial Decisions Over Time",
+   "authors": [
+    "Catherine Zhang",
+    "Si Li"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/skjq7_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/skjq7_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/skjq7_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-03",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship",
+    "ai_work"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "ai_work:artificial intelligence, ai, entrepreneur",
+    "entrepreneurship:entrepreneur"
+   ],
+   "recommended": true,
+   "note": "Conceptual theory of AI-augmented real options reasoning across venture option creation, holding, and exercise, with propositions.",
+   "abstract": "Entrepreneurs increasingly create, value, and abandon venture options with the help of generative and predictive artificial intelligence (AI). Real options reasoning explains how entrepreneurs stage commitments under uncertainty, but it treats the information that drives option creation, holding, and exercise as something the entrepreneur gathers alone. We develop a theory of AI-augmented real options reasoning that follows a venture option across three phases. In the creation phase, AI lowers the cost of generating options but homogenizes them across entrepreneurs, which erodes the proprietary value of each option. In the holding phase, AI raises the precision of interim signals, which shortens optimal holding periods yet invites premature exercise when AI predictions are confidently wrong. In the exercise and abandonment phase, AI acts as a disciplining counterweight to escalation of commitment, but only when entrepreneurs calibrate their reliance on machine advice. We derive seven propositions and identify boundary conditions tied to the jagged frontier of AI competence, algorithm aversion, and venture age. The framework reframes AI as a source of option value and option destruction, and it specifies when AI improves the temporal quality of entrepreneurial decisions.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/3jwvu_v1",
+   "title": "Task Verifiability and the Labor Market Impact of Artificial Intelligence",
+   "authors": [
+    "Yu Zhang"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/3jwvu_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/3jwvu_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/3jwvu_v1/",
+   "pdf_url": null,
+   "published_at": "2026-11-28",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "ai_work:llm, artificial intelligence, ai, automation",
+    "orgs_inequality:hiring, organization, workplace, labor market"
+   ],
+   "recommended": true,
+   "note": "Builds a task verifiability index from O*NET and links it to LLM exposure, wages, and automation across occupations.",
+   "abstract": "Generative artificial intelligence has sharply compressed the cost of producing text, code, and analytical drafts. Yet prevailing measures of technological exposure examine which work tasks models can reach, neglecting how output verification and institutional accountability constrain workplace automation. We argue that the boundary of AI substitution is governed by task verifiability: the ease with which output quality can be evaluated and audited in production. Low-cost verification supplies reliable reward signals for rapid model iteration on the supply side and allows organizations to delegate autonomous execution within clear liability boundaries on the demand side. Using task statements across the U.S. O*NET database, we construct a five-dimensional Task Verifiability Index (TVI) and combine it with tool-augmented LLM exposure and national employment and wage records. Across occupations, task verifiability correlates negatively with technological exposure: roughly four-fifths of exposed annual wages reside in low-verifiability occupations where AI predominantly complements human judgment. Within the same occupation, however, higher task verifiability substantially raises the probability that an exposed task undergoes substantive automation. Unbundling highly verifiable execution tasks from broader professional roles accounts for the coexistence of entry-level hiring contractions and persistent returns to senior expertise.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2611.34099",
+   "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
+   "authors": [
+    "Vincent Rost",
+    "Fabian Stephany"
+   ],
+   "venue": "arXiv econ.GN",
+   "source_slug": "arxiv-econ-gn",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.34099",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.34099",
+   "paper_url": "https://arxiv.org/pdf/2611.34099v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.34099v1",
+   "published_at": "2026-11-25",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work",
+    "orgs_inequality"
+   ],
+   "relevance_score": 9,
+   "relevance_reasons": [
+    "ai_work:artificial intelligence, ai, automation, labour",
+    "orgs_inequality:hiring, firm"
+   ],
+   "recommended": true,
+   "note": "Pre-registered survey experiment with managers at 1,435 German firms on AI substituting for entry-level hires by task complexity.",
+   "abstract": "How does task complexity shape firms' willingness to substitute entry-level labour with artificial intelligence (AI) tools? We study this question using a pre-registered survey experiment with managers from 1,435 German firms in the information economy and manufacturing industry. Managers are randomly assigned to consider a long lasting need for additional capacity involving either well-structured and standardised tasks, or more complex tasks that require professional judgement, contextual knowledge and independent problem-solving. Relative to standardised tasks, complex tasks reduce willingness to use AI rather than hire an entry-level employee by 0.54 points on a five-point scale and increase the importance attached to human oversight by 0.15 points. Further, pre-treatment responses indicate that managers expect the availability of AI applications to reduce hiring of both entry-level employees and experienced workers, but significantly more strongly for entry-level workers.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1287/mnsc.2024.04384",
+   "title": "Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform",
+   "authors": [
+    "Fei Teng",
+    "Tristan L. Botelho",
+    "K. Sudhir"
+   ],
+   "venue": "Management Science",
+   "source_slug": "mnsc",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1287/mnsc.2024.04384",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1287/mnsc.2024.04384",
+   "paper_url": "https://doi.org/10.1287/mnsc.2024.04384",
+   "pdf_url": null,
+   "published_at": "2026-11-30",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "orgs_inequality"
+   ],
+   "relevance_score": 8,
+   "relevance_reasons": [
+    "orgs_inequality:discrimination, minority"
+   ],
+   "recommended": true,
+   "note": "Gig platform data and model on how displayed ratings amplify customer discrimination against minority workers, creating earnings gaps.",
+   "abstract": "This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market. This paper was accepted by Raphael Thomadsen, marketing. Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/kpvyq_v1",
+   "title": "Collective Voice and Generative AI at Work: Workplace Representation, Bargaining Coverage, Job Quality and Well-being in Europe",
+   "authors": [
+    "Matias Arriagada-Venegas"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/kpvyq_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/kpvyq_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/kpvyq_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-03",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 8,
+   "relevance_reasons": [
+    "ai_work:generative ai, artificial intelligence, ai, job"
+   ],
+   "recommended": true,
+   "note": "Survey of 29 European countries linking generative AI use to job quality and well-being, moderated by workplace representation and bargaining coverage.",
+   "abstract": "Who decides how technology changes work is a central question for industrial democracy. This study examines whether workplace collective representation and national collective bargaining coverage condition how generative artificial intelligence (AI) use relates to job quality and well-being. Using European Working Conditions Survey 2024 data for 19,847 employees in 29 countries, two-level moderated mediation models show that generative AI use is associated with higher task autonomy and higher work intensity, with indirect effects of opposite sign on well-being. The association with work intensity is weaker where workplace representation exists, whereas bargaining coverage shows no such pattern.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2611.38835",
+   "title": "Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background",
+   "authors": [
+    "Bayram Cakir",
+    "Tuana Ozkan"
+   ],
+   "venue": "arXiv econ.GN",
+   "source_slug": "arxiv-econ-gn",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.38835",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.38835",
+   "paper_url": "https://arxiv.org/pdf/2611.38835v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.38835v1",
+   "published_at": "2026-11-28",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship",
+    "orgs_inequality"
+   ],
+   "relevance_score": 8,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, founder, business owner",
+    "orgs_inequality:gender gap, gender, women, parental"
+   ],
+   "recommended": true,
+   "note": "NLSY79 descriptive analysis of business ownership entry and survival by gender, nativity, education, and family background.",
+   "abstract": "This study examines entrepreneurship as a two-stage process: entry into business ownership and post-entry business outcomes. Using the National Longitudinal Survey of Youth 1979 (NLSY79), we compare unweighted descriptive rates across sex, nativity, educational attainment, parental education, and early-life family income. All relationships are descriptive associations, not causal effects. Among 8,201 respondents, 1,231 report having owned a business. The clearest entry pattern is by sex: 18.2% of men report ownership versus 11.9% of women, and the male rate remains higher within every education, parental-education, and family-income category, although the gap nearly closes in the doctoral/professional group. Ownership tends to be higher in more-educated and higher-income groups, but not monotonically. U.S.-born and foreign-born respondents have similar ownership rates (15.1% and 13.9%). For post-entry outcomes, we restrict the sample to founders of their first business and define success as continued ownership or sale, and failure as shutdown. Among 629 founders, 36.7% are successful under this proxy. Male and female founders have nearly identical success rates (36.9% and 36.4%). Foreign-born founders show a higher rate (45.9%, n=37) than U.S.-born founders (36.3%), but the sample is too small for firm conclusions. Education, parental education, and family income show less consistent post-entry differences. The main finding is a strong gender gap in entrepreneurial entry that is not mirrored in post-entry success, highlighting the value of separating who enters entrepreneurship from how founders fare afterwards.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1177/10422587261500353",
+   "title": "Hybrid Entrepreneurship, Gender, and Sexual Orientation: A Replication and Extension of Folta et al. (2010)",
+   "authors": [
+    "Erwan Dujeancourt",
+    "Lucia Naldi",
+    "Samuel Mann"
+   ],
+   "venue": "Entrepreneurship Theory and Practice",
+   "source_slug": "etp",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1177/10422587261500353",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1177/10422587261500353",
+   "paper_url": "https://journals.sagepub.com/doi/pdf/10.1177/10422587261500353",
+   "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/10422587261500353",
+   "published_at": "2026-12-02",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship",
+    "orgs_inequality"
+   ],
+   "relevance_score": 8,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, self-employ",
+    "orgs_inequality:gender, employer"
+   ],
+   "recommended": true,
+   "note": "Replication on Swedish employer-employee data of hybrid entrepreneurship entry; heterogeneity by gender and sexual orientation.",
+   "abstract": "We replicate and extend Folta et al.’s study on hybrid entrepreneurship using Swedish employer-employee data (2002–2021). Across a more recent period and all industries, we find that hybrid entrepreneurship remains a major entry path into entrepreneurship. Hybrid entrants differ from direct entrants in ways consistent with the transitional rationale, yet more of them than in the original study return to wage work rather than transition to self-employment. Our extension further shows that these patterns are not uniform across socially situated groups, establishing gender and sexual orientation as important boundary conditions of Folta et al.’s framework.",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1177/02685809261509443",
+   "title": "An old problem, new faces: Vulnerability as a bridge between social class and poverty",
+   "authors": [
+    "Emmanuelle Barozet"
+   ],
+   "venue": "International Sociology",
+   "source_slug": "alerts",
+   "source_category": "alert",
+   "publication_status": "published",
+   "doi": "10.1177/02685809261509443",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1177/02685809261509443",
+   "paper_url": "https://journals.sagepub.com/doi/pdf/10.1177/02685809261509443",
+   "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02685809261509443",
+   "published_at": "2026-11-28",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "orgs_inequality"
+   ],
+   "relevance_score": 7,
+   "relevance_reasons": [
+    "orgs_inequality:social class, gender"
+   ],
+   "recommended": false,
+   "note": "Narrative review linking class analysis and poverty via vulnerability; employment, gender, mobility, algorithmic exploitation.",
+   "abstract": "Class analysis and poverty research have largely developed as separate fields. Drawing on a critical narrative review of classical and contemporary literature, this article argues that they answer complementary questions: class analysis explains who is exposed to deprivation and why, while poverty measurement establishes what deprivation consists of and how it can be measured. This article proposes vulnerability, understood as the class-structured risk of falling into, or remaining in, poverty over time, as the concept that articulates both. This risk is mediated by the employment relationship, the gendered division of labour and social rights, which shape how class position translates into deprivation. The article then examines five transformations currently reshaping its distribution across classes: declining mobility, weakening social protection, forced migration, illegal economies and algorithmic exploitation.",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1007/s11187-026-01295-4",
+   "title": "Does SME success in the public sector lead to success in the private sector? An organisational legitimacy perspective",
+   "authors": [
+    "Anže Burger",
+    "Anthony Flynn",
+    "Patricia Kotnik"
+   ],
+   "venue": "Small Business Economics",
+   "source_slug": "sbe",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1007/s11187-026-01295-4",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1007/s11187-026-01295-4",
+   "paper_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01295-4.pdf",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01295-4.pdf",
+   "published_at": "2026-12-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 7,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, small business"
+   ],
+   "recommended": false,
+   "note": "Slovenian firm-level data show public contract wins raise private revenues of young micro-enterprises via legitimacy.",
+   "abstract": "The performance effect of public contracting is an emerging line of inquiry in small business economics and entrepreneurship. Here, we examine if winning a public contract leads on to success in the private sector for SMEs. To do this, we use a comprehensive firm-level dataset of public contracts awarded by Slovenian authorities between 2014 and 2023, alongside financial statements for the entire population of Slovenian firms. Our results reveal that winners of public contracts had approximately 60% higher private sector revenues than control firms 5 years after the event, and the effect is primarily attributable to micro-enterprises. Young micro-enterprises exhibit higher performance effects than older micro-enterprises. Organisational legitimacy is shown to mediate the public contracting-performance relationship, especially legitimacy from a customer perspective. In sum, public contracting is found to be an important but previously unexplored legitimating mechanism for young micro-enterprises that can increase their private sector revenues over the long-term.",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/z7yt4_v1",
+   "title": "Imprinted to Exit: A Computational Model of Founder Imprinting, Public Market Misfit, and Public-to-Private Reversals",
+   "authors": [
+    "Dustin Wayne",
+    "Will Swanson"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/z7yt4_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/z7yt4_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/z7yt4_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-03",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 7,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, founder"
+   ],
+   "recommended": false,
+   "note": "Computational model of founder imprinting and public-to-private reversals; speaks to founder effects on post-IPO firm trajectories.",
+   "abstract": "Going public is often treated as the culmination of entrepreneurial growth, yet a meaningful share of firms later reverse course and return to private ownership. Recent work suggests that founder characteristics imprinted at founding shape these public-to-private transitions, but the mechanisms linking imprinting to reversal, and their timing, are difficult to observe directly. We develop a computational model in which firms carry a founding imprint that conflicts with the short-term pressures of public markets, accumulate misfit over time, and decide whether to go private as misvaluation, buyout credit, and performance relative to aspirations fluctuate. The imprint decays after the founder leaves the chief executive role and is diluted in firms that go public at older ages. Simulating 8,000 firms over 20 years, we find that firms with strong founding imprints are more than eleven times as likely to go private as firms with weak imprints. The effect of the imprint is amplified when the founder remains chief executive, partly substituted by founder control, and weaker for firms that go public later. The hazard of going private follows an inverted U over time since the IPO, peaking near the tenth year. The model clarifies how founding conditions echo through the public life of firms and why strategic reversals cluster in time.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1007/s11187-026-01299-0",
+   "title": "One hour to Singapore: synergies between entrepreneurial ecosystems and productive entrepreneurship",
+   "authors": [
+    "Antje Fiedler",
+    "David B. Audretsch",
+    "Benjamin Fath",
+    "Siah Hwee Ang"
+   ],
+   "venue": "Small Business Economics",
+   "source_slug": "sbe",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1007/s11187-026-01299-0",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1007/s11187-026-01299-0",
+   "paper_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01299-0.pdf",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01299-0.pdf",
+   "published_at": "2026-11-28",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 7,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur"
+   ],
+   "recommended": false,
+   "note": "Interview study in Southeast Asia on how entrepreneurs combine resources across entrepreneurial ecosystems; substitution, complementarity, enhancement.",
+   "abstract": "Entrepreneurial ecosystem (EE) research has largely focused on how resources available within a particular location support product entrepreneurship. Yet, while EE linkages are increasingly recognised in resourcing entrepreneurship, the mechanisms through which entrepreneurs assemble resources across EEs remain not well understood. Drawing on 39 interviews with entrepreneurs, investors and EE builders in Southeast Asia (SEA), we identify three mechanisms through which entrepreneurs activate inter-EE linkages to create synergies. Substitution occurs when an external EE element performs a function that a weak or missing local element cannot perform. Complementarity captures when local and external elements jointly increase capacity. Enhancement describes when external enablers reduce the frictions involved in activating and strengthening substitution and complementarity. Inter-EE synergies depend on how entrepreneurs locate and combine elements for entrepreneurial ventures across EEs, allowing them to take advantage of the local strength of different EEs. Inter-EE synergies are double-edged: they can mitigate local deficiencies but also concentrate resources and value in dominant hubs and reinforce dependencies. The study extends EE theory by identifying the mechanisms and enabling conditions for actor-activated inter-EE linkages.",
+   "abstract_source": "crossref",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2611.36154",
+   "title": "Quantifying Human-AI Synergy",
+   "authors": [
+    "Christoph Riedl",
+    "Ben Weidmann"
+   ],
+   "venue": "arXiv cs.AI",
+   "source_slug": "arxiv-econ-gn",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.36154",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.36154",
+   "paper_url": "https://arxiv.org/pdf/2611.36154v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.36154v1",
+   "published_at": "2026-11-26",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 7,
+   "relevance_reasons": [
+    "ai_work:large language model, ai, labor, skill"
+   ],
+   "recommended": false,
+   "note": "Framework estimating individual and collaborative ability with LLMs; addresses whether AI equalizes or amplifies skill differences.",
+   "abstract": "Humans increasingly collaborate with AI, yet most research focuses on AI's net impact without modeling human-AI performance as a collaborative process. This limits our ability to understand who benefits from AI, and why. We develop a framework to explore the joint contributions of humans and AI. We separately estimate each person's individual and collaborative ability, while accounting for task difficulty. Using data from 667 people answering 396 questions alone and with one of two large language models ($11{,}008$ total answers), we find substantial synergy that cannot be explained by people simply adopting the AI's answers. Applied to a second dataset of one-way AI advice with explanations ($1{,}621$ individuals; $65{,}840$ answers), the same framework finds gains only where the AI is right and losses wherever it errs, showing that it distinguishes collaboration mechanisms rather than finding synergy by construction. We show that collaborative ability is a latent, measurable trait, distinct from individual problem-solving ability: people who perform best alone are not necessarily those who perform best with AI. Distinguishing these two dimensions reconciles whether AI equalizes or amplifies skill: AI acts simultaneously as a substitute for solo ability and a complement to collaborative ability. We find that people who are better at inferring what the AI knows collaborate more effectively with it---but are no better at solving problems when working alone---and that moment-to-moment shifts in perspective-taking predict the quality of the AI's responses.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2611.35492",
+   "title": "AI writing on social media is associated with greater engagement and productivity",
+   "authors": [
+    "Changyang Wu",
+    "Lynnette Hui Xian Ng",
+    "Meryl Ye",
+    "Yutong Zhang",
+    "James K. He",
+    "Felix Wallis",
+    "Steve Rathje"
+   ],
+   "venue": "arXiv cs.AI",
+   "source_slug": "arxiv-ai-work",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.35492",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.35492",
+   "paper_url": "https://arxiv.org/pdf/2611.35492v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.35492v1",
+   "published_at": "2026-11-26",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "ai_work:generative ai, ai, productivity"
+   ],
+   "recommended": false,
+   "note": "Large-scale LinkedIn analysis of AI-written posts, engagement, and posting productivity among professional authors.",
+   "abstract": "While past research has explored what goes \"viral\" or receives engagement on social media, most of this work explored virality prior to the rise of generative AI, and has not accounted for how AI has changed the nature of online engagement. Here, we explore how AI writing changes the nature of online virality using a large-scale dataset of posts on LinkedIn, a professional social media platform. Specifically, we scored 995,629 public posts by 420,288 authors using an open-weight model that estimates the extent of AI writing or editing in text. We found that an author's AI-generated or AI-edited posts received more engagement (comments and reactions) than that same author's non-AI posts. AI-assisted posts were also longer, less likely to contain links, and included more explicit requests to comment, share, and follow than non-AI posts. A mediation analysis found that these features helped explain the association between AI writing and engagement. We also followed 44,936 authors over the course of their posting histories, finding that authors who increased their AI usage (as opposed to those who did not) gained engagement per post, posted more frequently, and began writing longer posts. Despite research suggesting that people are dissatisfied with AI \"slop\" on social media, our work suggests that authors have an incentive to adopt AI in their posting in order to increase their overall engagement and productivity.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/njpgz_v1",
+   "title": "Behind the Algorithm: The Human Cost of AI's Hidden Workforce",
+   "authors": [
+    "Anusha Upadhyayula"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/njpgz_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/njpgz_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/njpgz_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-03",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "ai_work:artificial intelligence, ai, labor, worker"
+   ],
+   "recommended": false,
+   "note": "Analysis of exploitation of data annotation and content moderation workers in Global South subcontracting chains behind AI systems.",
+   "abstract": "Artificial intelligence is widely perceived as an autonomous technological achievement, obscuring the vast human labor infrastructure that makes it possible. This paper examines the exploitation of ghost workers – the invisible, largely Global South workforce that powers AI systems through data annotation and content moderation – and argues that their exploitation is not incidental but structural. Through an analysis of the subcontracting chains that insulate tech companies from accountability, the psychological and economic harms borne by workers, and the failures of existing labor law and platform governance frameworks to provide meaningful protection, this paper demonstrates that the AI industry has been permitted to build its infrastructure on human labor while accepting no legal responsibility for the humans performing it. Drawing on investigative reporting, academic literature, and legal case analysis, this paper recommends mandatory supply chain transparency, extension of labor protections to subcontracted workers, and standardized psychological harm disclosure requirements as essential steps toward accountability.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/entyv_v1",
+   "title": "Blaming the Machine? A Theory of Organizational Social Evaluation After Artificial Intelligence Failures",
+   "authors": [
+    "Xiaoqing Wang"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/entyv_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/entyv_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/entyv_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-03",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "ai_work:artificial intelligence, ai, hiring, firm",
+    "orgs_inequality:hiring, organization, firm"
+   ],
+   "recommended": false,
+   "note": "Theory of stakeholder and media evaluation of organizations after AI failures, including hiring and credit systems; organizational legitimacy lens.",
+   "abstract": "Organizations increasingly delegate customer interactions, hiring screens, credit decisions, and content generation to artificial intelligence (AI) systems, and these systems fail in public ways. Existing theories of organizational social evaluation explain how stakeholders judge firms after wrongdoing, product harm, and data breaches, but they assume a human or organizational wrongdoer whose intentions and capabilities can be inferred. AI failures disrupt this assumption because agency is distributed among the deploying firm, the technology vendor, and a system that acts with some autonomy. We develop a theory of how stakeholders and the media evaluate organizations after AI failures. We argue that AI failures create attributional ambiguity that observers resolve through three lenses: the autonomy of the system, the nature of the failure as a lapse of capability or of character, and the presence of mitigating circumstances such as shared vendor models. We derive propositions about media tenor, market reactions, industry spillovers, and the effectiveness of firm responses, and we explain why prior positive sentiment about a firm's AI can amplify penalties. The theory extends research on reputation, legitimacy, and stigma to settings in which machines act on behalf of organizations.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1007/s11187-026-01305-5",
+   "title": "Born to Be Happy? A Preregistered Replication and Extension of the Entrepreneurship Well-being Premium",
+   "authors": [
+    "Boris Nikolaev",
+    "Stephanie Brooke Escudero",
+    "Michael Lerman"
+   ],
+   "venue": "Small Business Economics",
+   "source_slug": "sbe",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1007/s11187-026-01305-5",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1007/s11187-026-01305-5",
+   "paper_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01305-5.pdf",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11187-026-01305-5.pdf",
+   "published_at": "2026-11-26",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur"
+   ],
+   "recommended": false,
+   "note": "Preregistered replication and extension of the entrepreneurship well-being premium.",
+   "abstract": null,
+   "abstract_source": null,
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1016/j.jbusvent.2026.106665",
+   "title": "Digital transformation and entrepreneurial boundary formation: Evidence from foreign-partner sourcing in international new ventures",
+   "authors": [
+    "Byungchul Choi",
+    "Jeoung Yul Lee",
+    "Huda Khan",
+    "Haemin Dennis Park"
+   ],
+   "venue": "Journal of Business Venturing",
+   "source_slug": "jbv",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1016/j.jbusvent.2026.106665",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1016/j.jbusvent.2026.106665",
+   "paper_url": "https://doi.org/10.1016/j.jbusvent.2026.106665",
+   "pdf_url": null,
+   "published_at": "2027-03-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2027,
+   "volume": "42",
+   "issue": "2",
+   "pages": "106665",
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur, new venture"
+   ],
+   "recommended": false,
+   "note": "International new ventures and foreign-partner sourcing under digital transformation; new-venture strategy and boundaries.",
+   "abstract": null,
+   "abstract_source": null,
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1016/j.respol.2026.105667",
+   "title": "Does training in AI affect PhD students' careers? Evidence from France",
+   "authors": [
+    "Pierre Boutros",
+    "Eliana Diodati",
+    "Michele Pezzoni",
+    "Fabiana Visentin"
+   ],
+   "venue": "Research Policy",
+   "source_slug": "respol",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1016/j.respol.2026.105667",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1016/j.respol.2026.105667",
+   "paper_url": "https://www.sciencedirect.com/science/article/pii/S0048733326002581/pdf",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0048733326002581/pdf",
+   "published_at": "2027-03-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2027,
+   "volume": "56",
+   "issue": "2",
+   "pages": "105667",
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "ai_work:artificial intelligence, ai, labor",
+    "entrepreneurship:patent, r&d",
+    "orgs_inequality:career, organization, labor market"
+   ],
+   "recommended": false,
+   "note": "Matched comparison of careers of French STEM PhDs with and without AI training; labor-market outcomes and skills.",
+   "abstract": "The rise of Artificial Intelligence (AI) urges us to better understand its impact on the labor market. This paper is the first to analyze the supply of individuals with AI training entering the labor market. We estimate the relationship between AI training and individuals' careers for the entire population of French STEM PhD graduates who graduated between 2010 and 2018. After matching on observable characteristics, we compare the careers of PhD students trained in AI with those of a control sample of similar students who had no AI training. We find that AI training is not associated with the probability of pursuing a career in research and development (R&D) after graduation. However, students who receive AI training during their PhD and pursue an R&D career show a greater probability of publishing on AI topics and higher research impact after graduation than their non-AI counterparts. We also observe heterogeneity across disciplines. In Computer Science, AI-trained students are less likely to join private research organizations after graduation than their non-AI counterparts, whereas in disciplines other than Computer Science, AI training is associated with greater patenting activity and international mobility after graduation.",
+   "abstract_source": "openalex",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1086/744979",
+   "title": "Reconciling Estimates of the Long-Term Earnings Effect of Fertility",
+   "authors": [
+    "Simon Bensnes",
+    "Ingrid Huitfeldt",
+    "Edwin Leuven"
+   ],
+   "venue": "Journal of Labor Economics",
+   "source_slug": "jole",
+   "source_category": "economics_journal",
+   "publication_status": "published",
+   "doi": "10.1086/744979",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1086/744979",
+   "paper_url": "https://www.econstor.eu/bitstream/10419/278872/1/dp16174.pdf",
+   "pdf_url": "https://www.econstor.eu/bitstream/10419/278872/1/dp16174.pdf",
+   "published_at": "2026-11-16",
+   "first_seen_at": "2026-11-18T18:41:50Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "orgs_inequality"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "orgs_inequality:women"
+   ],
+   "recommended": false,
+   "note": "Estimates long-term child penalty in mothers' earnings relative to partners; gender earnings gap with event-study and IV comparison.",
+   "abstract": "This paper presents novel methodological and empirical contributions to the child penalty literature. We propose a new estimator that combines elements from standard event study and instrumental variable estimators and demonstrate their relatedness. Our analysis shows that all three approaches yield substantial estimates of the long-term impact of children on the earnings gap between mothers and their partners, commonly known as the child penalty, ranging from 11 to 18 percent. However, the models not only estimate different magnitudes of the child penalty, they also lead to very different conclusions as to whether it is mothers or partners who drive this penalty  the key policy concern. While the event study attributes the entire impact to mothers, our results suggest that maternal responses account for only around one fourth of the penalty. Our paper also has broader implications for event-study designs. In particular, we assess the validity of the event-study assumptions using external information and characterize biases arising from selection in treatment timing. We find that women time fertility as their earnings profile flattens. The implication of this is that the event-study overestimates women's earnings penalty as it relies on estimates of counterfactual wage profiles that are too high. These new insights in the nature of selection into fertility show that common intuitions regarding parallel trend assumptions may be misleading, and that pre-trends may be uninformative about the sign of the selection bias in the treatment period.",
+   "abstract_source": "openalex",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.31235/osf.io/74j5m_v1",
+   "title": "Shoe making Occupation: Livelihoods Process of Jatav from Historical lens in Agra, Uttar Pradesh",
+   "authors": [
+    "Dinesh Chand",
+    "Dr. Jyotasana",
+    "Dr. Naveen Siriman",
+    "Keerthivasan S"
+   ],
+   "venue": "SocArXiv",
+   "source_slug": "socarxiv",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": "10.31235/osf.io/74j5m_v1",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://osf.io/preprints/socarxiv/74j5m_v1/",
+   "paper_url": "https://osf.io/preprints/socarxiv/74j5m_v1/",
+   "pdf_url": null,
+   "published_at": "2026-12-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "orgs_inequality",
+    "entrepreneurship"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "orgs_inequality:socio-economic, occupation"
+   ],
+   "recommended": false,
+   "note": "Qualitative study of Jatav caste livelihoods in Agra's footwear industry; financial exclusion, ownership gaps, and caste-based marginality.",
+   "abstract": "Jatav, historically known as Chamars, is one of the ‘Untouchable’ communities (Singh, 2020) in Agra who occupy the highest numbers in Scheduled Caste (SCs) population in Uttar Pradesh. Agra is one of the shoe manufacturers suppliers within and outside of India (Sharma, 2014). Agra as a city and Jatav as a community have a long history of engaging in footwear industries as their livelihood. Jatav among Scheduled Castes were the key manufacture and are engaged in the footwear business even as a daily wage labourer, supervision, skilled workers in production. Until 1970, many small middle industries were owned by the Jatav community, after this many other communities entered and started to own the larger factories (Minchy, 2015) and owned a mass production of footwear. At present, Jatav works in the footwear occupation at the level of labour mostly while the ownership and marketing have rarely been in the hands. However, a very few small-scale businesses are owned by Jatav, but the production and market are very low due to financial exclusion, caste identity, and lack of market support system. They are rarely given the opportunity to borrow loans from banks or any other support. For labour, which is Jatav, to carry a working in Footwears as a stigma. This paper is objective to understand Jatav’s livelihood strategy, their socio-economic condition and financial exclusion in footwear business, perpetuation of caste-based marginality. Major research question is how and how Jatav are still either of small-scale owner or wage labourer while footwear has been their historical work. and why it is a stigma for them rather than the non-Jatav community who own larger footwear companies in Agra. This article is based on the experiences of the researcher, substantiate data collected through the footwear workers, family members, and small-scale industry owners during 2017. Papers have also considered studies and reports about Jatav engaged in footwear. This paper is part of the initial study for planning a larger study in Agra about the livelihood of Jatav based on Footwears.",
+   "abstract_source": "osf",
+   "version_note": null
+  },
+  {
+   "canonical_key": "arxiv:2611.38254",
+   "title": "Too fast to adjust: AI adoption speed and finite adjustment capacity",
+   "authors": [
+    "Eduardo Levy Yeyati"
+   ],
+   "venue": "arXiv econ.GN",
+   "source_slug": "arxiv-econ-gn",
+   "source_category": "preprint",
+   "publication_status": "preprint",
+   "doi": null,
+   "arxiv_id": "2611.38254",
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://arxiv.org/abs/2611.38254",
+   "paper_url": "https://arxiv.org/pdf/2611.38254v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.38254v1",
+   "published_at": "2026-11-27",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "ai_work"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "ai_work:ai, automation, labor, worker"
+   ],
+   "recommended": false,
+   "note": "Model of AI adoption speed with finite retraining capacity; displacement, delayed reemployment, and labor-force exit.",
+   "abstract": "Finite retraining capacity makes adoption speed matter even when eventual automation is fixed. Faster diffusion concentrates displacement, lengthens retraining queues, delays reemployment, and pushes some workers out of the labor force. I model exit as a stopping decision and use earnings-based measures of market output and welfare that differ in their treatment of nonwork. Shared retraining capacity also creates an externality: each additional displacement slows the reallocation of other workers. Under the reference capacity scenario, shortening the adoption transition by 70 percent raises the share of displaced workers persistently leaving the labor force from 8.0 to 26.0 percent. The acceleration requires a remaining labor productivity level gain at full adoption of 7.2 percent to break even in welfare and 12.0 percent in market output.",
+   "abstract_source": "arxiv",
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1016/j.jbusvent.2026.106670",
+   "title": "Trusted but unfunded: Visionary and adversity rhetoric in entrepreneurial pitches",
+   "authors": [
+    "Katrina M. Brownell",
+    "Indunil P. Dharmasiri"
+   ],
+   "venue": "Journal of Business Venturing",
+   "source_slug": "jbv",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1016/j.jbusvent.2026.106670",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1016/j.jbusvent.2026.106670",
+   "paper_url": "https://doi.org/10.1016/j.jbusvent.2026.106670",
+   "pdf_url": null,
+   "published_at": "2027-03-01",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2027,
+   "volume": "42",
+   "issue": "2",
+   "pages": "106670",
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur"
+   ],
+   "recommended": false,
+   "note": "Visionary and adversity rhetoric in entrepreneurial pitches and funding outcomes; founder resource acquisition.",
+   "abstract": null,
+   "abstract_source": null,
+   "version_note": null
+  },
+  {
+   "canonical_key": "doi:10.1177/10422587261508798",
+   "title": "When Family Weighs In: Family Feedback and Entrepreneurial Opportunity Evaluation",
+   "authors": [
+    "Izuchukwu Mbaraonye",
+    "Andrew A. Hanna",
+    "Varkey Titus"
+   ],
+   "venue": "Entrepreneurship Theory and Practice",
+   "source_slug": "etp",
+   "source_category": "management_journal",
+   "publication_status": "published",
+   "doi": "10.1177/10422587261508798",
+   "arxiv_id": null,
+   "nber_id": null,
+   "ssrn_id": null,
+   "primary_url": "https://doi.org/10.1177/10422587261508798",
+   "paper_url": "https://journals.sagepub.com/doi/pdf/10.1177/10422587261508798",
+   "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/10422587261508798",
+   "published_at": "2026-11-29",
+   "first_seen_at": "2026-12-03T12:20:54Z",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "issue_number": 8,
+   "sets": [
+    "entrepreneurship"
+   ],
+   "relevance_score": 6,
+   "relevance_reasons": [
+    "entrepreneurship:entrepreneur"
+   ],
+   "recommended": false,
+   "note": "Conjoint studies on how family feedback shapes entrepreneurs' opportunity evaluation, by family system characteristics.",
+   "abstract": "Families are among the most influential audiences for entrepreneurs considering new opportunities. However, the impact of family feedback on entrepreneurs’ opportunity evaluations remains poorly understood. Drawing on family systems theory, we conceptualize family feedback as a regulatory mechanism that shapes how entrepreneurs evaluate opportunities and theorize that its effects are asymmetric, with negative feedback exerting a disproportionately stronger influence than positive feedback. We also propose that this influence varies based on entrepreneurs’ family system characteristics: their status as a key decision-maker, in-group orientation, and sibship size. We test our predictions using two conjoint studies and find consistent support for our hypotheses.",
+   "abstract_source": "crossref",
+   "version_note": null
+  }
+ ]
+}

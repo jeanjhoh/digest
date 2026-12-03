@@ -1,6 +1,6 @@
 {
  "aejapp": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -14,25 +14,25 @@
   }
  },
  "aer": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 12
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-10-01",
   "totals": {
    "in_scope": 3,
-   "pulled": 19
+   "pulled": 31
   }
  },
  "aeri": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 9
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
@@ -42,7 +42,7 @@
   }
  },
  "ajs": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -52,29 +52,29 @@
   "latest_in_scope_at": null,
   "totals": {
    "in_scope": 0,
-   "pulled": 12
+   "pulled": 13
   }
  },
  "alerts": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
-  "last_error": null,
-  "last_run": {
-   "in_scope": 0,
-   "pulled": 0
-  },
-  "last_status": "ok",
-  "latest_in_scope_at": "2026-10-25",
-  "totals": {
-   "in_scope": 2,
-   "pulled": 4
-  }
- },
- "amd": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 1,
    "pulled": 1
+  },
+  "last_status": "ok",
+  "latest_in_scope_at": "2026-11-28",
+  "totals": {
+   "in_scope": 3,
+   "pulled": 5
+  }
+ },
+ "amd": {
+  "last_checked_at": "2026-12-03T12:20:54Z",
+  "last_error": null,
+  "last_run": {
+   "in_scope": 0,
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-23",
@@ -84,25 +84,25 @@
   }
  },
  "amj": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 0
+   "in_scope": 0,
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-18",
   "totals": {
    "in_scope": 2,
-   "pulled": 6
+   "pulled": 7
   }
  },
  "amr": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
@@ -112,21 +112,21 @@
   }
  },
  "annals": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-09-29",
   "totals": {
    "in_scope": 1,
-   "pulled": 5
+   "pulled": 6
   }
  },
  "arsoc": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -140,39 +140,39 @@
   }
  },
  "arxiv-ai-work": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 3,
-   "pulled": 112
+   "in_scope": 2,
+   "pulled": 120
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-23",
+  "latest_in_scope_at": "2026-11-27",
   "totals": {
-   "in_scope": 19,
-   "pulled": 953
+   "in_scope": 21,
+   "pulled": 1073
   }
  },
  "arxiv-econ-gn": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 3,
-   "pulled": 25
+   "in_scope": 5,
+   "pulled": 43
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-23",
+  "latest_in_scope_at": "2026-11-30",
   "totals": {
-   "in_scope": 20,
-   "pulled": 217
+   "in_scope": 25,
+   "pulled": 260
   }
  },
  "asq": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-03",
@@ -182,11 +182,11 @@
   }
  },
  "asr": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 2
+   "in_scope": 0,
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-19",
@@ -196,11 +196,11 @@
   }
  },
  "ecta": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 13
+   "in_scope": 0,
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-01-01",
@@ -210,25 +210,25 @@
   }
  },
  "etp": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 2,
+   "pulled": 3
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-20",
+  "latest_in_scope_at": "2026-12-02",
   "totals": {
-   "in_scope": 4,
-   "pulled": 6
+   "in_scope": 6,
+   "pulled": 9
   }
  },
  "isr": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-13",
@@ -238,35 +238,35 @@
   }
  },
  "jap": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-05",
   "totals": {
    "in_scope": 1,
-   "pulled": 11
+   "pulled": 12
   }
  },
  "jbv": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 2,
+   "pulled": 3
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2027-01-01",
+  "latest_in_scope_at": "2027-03-01",
   "totals": {
-   "in_scope": 8,
-   "pulled": 11
+   "in_scope": 10,
+   "pulled": 14
   }
  },
  "jep": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -280,21 +280,21 @@
   }
  },
  "jf": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 3
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-10-08",
   "totals": {
    "in_scope": 1,
-   "pulled": 19
+   "pulled": 22
   }
  },
  "jfe": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -304,109 +304,109 @@
   "latest_in_scope_at": null,
   "totals": {
    "in_scope": 0,
-   "pulled": 22
+   "pulled": 26
   }
  },
  "jms": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
+  "last_error": null,
+  "last_run": {
+   "in_scope": 0,
+   "pulled": 3
+  },
+  "last_status": "ok",
+  "latest_in_scope_at": "2026-11-05",
+  "totals": {
+   "in_scope": 2,
+   "pulled": 30
+  }
+ },
+ "jole": {
+  "last_checked_at": "2026-12-03T12:20:54Z",
+  "last_error": null,
+  "last_run": {
+   "in_scope": 1,
+   "pulled": 0
+  },
+  "last_status": "ok",
+  "latest_in_scope_at": "2026-11-17",
+  "totals": {
+   "in_scope": 5,
+   "pulled": 25
+  }
+ },
+ "jom": {
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
    "pulled": 1
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-05",
-  "totals": {
-   "in_scope": 2,
-   "pulled": 27
-  }
- },
- "jole": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
-  "last_error": null,
-  "last_run": {
-   "in_scope": 0,
-   "pulled": 0
-  },
-  "last_status": "ok",
-  "latest_in_scope_at": "2026-11-17",
-  "totals": {
-   "in_scope": 4,
-   "pulled": 25
-  }
- },
- "jom": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
-  "last_error": null,
-  "last_run": {
-   "in_scope": 1,
-   "pulled": 6
-  },
-  "last_status": "ok",
   "latest_in_scope_at": "2026-11-25",
   "totals": {
    "in_scope": 1,
-   "pulled": 13
+   "pulled": 14
   }
  },
  "jpe": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 4
+   "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
   "totals": {
    "in_scope": 0,
-   "pulled": 14
+   "pulled": 16
   }
  },
  "misq": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-08-03",
   "totals": {
    "in_scope": 1,
-   "pulled": 17
+   "pulled": 19
   }
  },
  "mnsc": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 2,
-   "pulled": 15
+   "pulled": 16
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-25",
+  "latest_in_scope_at": "2026-11-30",
   "totals": {
-   "in_scope": 9,
-   "pulled": 82
+   "in_scope": 11,
+   "pulled": 98
   }
  },
  "nature": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 93
+   "pulled": 69
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
   "totals": {
    "in_scope": 0,
-   "pulled": 673
+   "pulled": 742
   }
  },
  "nber": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -420,7 +420,7 @@
   }
  },
  "nep-ent": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -434,21 +434,21 @@
   }
  },
  "nhb": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 9
+   "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-10-26",
   "totals": {
    "in_scope": 2,
-   "pulled": 39
+   "pulled": 41
   }
  },
  "obhdp": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -462,25 +462,25 @@
   }
  },
  "orgsci": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-10",
   "totals": {
    "in_scope": 3,
-   "pulled": 16
+   "pulled": 18
   }
  },
  "orgstud": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 2
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
@@ -490,49 +490,49 @@
   }
  },
  "pnas": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 101
+   "pulled": 59
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-16",
   "totals": {
    "in_scope": 2,
-   "pulled": 817
+   "pulled": 876
   }
  },
  "qje": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
+   "in_scope": 0,
    "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-24",
   "totals": {
    "in_scope": 3,
-   "pulled": 12
+   "pulled": 14
   }
  },
  "respol": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 0,
+   "in_scope": 1,
    "pulled": 3
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2027-01-01",
+  "latest_in_scope_at": "2027-03-01",
   "totals": {
-   "in_scope": 3,
-   "pulled": 28
+   "in_scope": 4,
+   "pulled": 31
   }
  },
  "restat": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -546,77 +546,77 @@
   }
  },
  "restud": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 3
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-13",
   "totals": {
    "in_scope": 1,
-   "pulled": 17
+   "pulled": 18
   }
  },
  "rfs": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 3
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-10-06",
   "totals": {
    "in_scope": 1,
-   "pulled": 13
+   "pulled": 14
   }
  },
  "sbe": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 2,
-   "pulled": 5
+   "in_scope": 3,
+   "pulled": 4
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-23",
+  "latest_in_scope_at": "2026-12-01",
   "totals": {
-   "in_scope": 7,
-   "pulled": 16
+   "in_scope": 10,
+   "pulled": 20
   }
  },
  "science": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 37
+   "pulled": 32
   },
   "last_status": "ok",
   "latest_in_scope_at": null,
   "totals": {
    "in_scope": 0,
-   "pulled": 322
+   "pulled": 354
   }
  },
  "sej": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
+   "in_scope": 0,
    "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-24",
   "totals": {
    "in_scope": 18,
-   "pulled": 25
+   "pulled": 26
   }
  },
  "ser": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -630,39 +630,39 @@
   }
  },
  "smj": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 1,
-   "pulled": 1
+   "in_scope": 0,
+   "pulled": 2
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-18",
   "totals": {
    "in_scope": 3,
-   "pulled": 10
+   "pulled": 12
   }
  },
  "socarxiv": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
-   "in_scope": 6,
-   "pulled": 123
+   "in_scope": 8,
+   "pulled": 134
   },
   "last_status": "ok",
-  "latest_in_scope_at": "2026-11-25",
+  "latest_in_scope_at": "2026-12-03",
   "totals": {
-   "in_scope": 54,
-   "pulled": 983
+   "in_scope": 62,
+   "pulled": 1117
   }
  },
  "socforces": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 1
+   "pulled": 0
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-03",
@@ -672,7 +672,7 @@
   }
  },
  "socsci": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
@@ -686,21 +686,21 @@
   }
  },
  "stratsci": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,
-   "pulled": 0
+   "pulled": 1
   },
   "last_status": "ok",
   "latest_in_scope_at": "2026-11-13",
   "totals": {
    "in_scope": 1,
-   "pulled": 2
+   "pulled": 3
   }
  },
  "wox": {
-  "last_checked_at": "2026-11-25T19:48:44Z",
+  "last_checked_at": "2026-12-03T12:20:54Z",
   "last_error": null,
   "last_run": {
    "in_scope": 0,

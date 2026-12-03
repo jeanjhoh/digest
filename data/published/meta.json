@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-25T19:52:00Z",
+ "generated_at": "2026-12-03T12:24:49Z",
  "site": {
   "title": "Weekly Research Digest",
   "nav_label": "Digest",
@@ -73,7 +73,7 @@
   "working_paper": "Working paper",
   "preprint": "Preprint"
  },
- "latest_issue": 7,
+ "latest_issue": 8,
  "issues": [
   {
    "number": 1,
@@ -261,11 +261,37 @@
     "in_scope": 26,
     "est_cost_usd": 0.2564
    }
+  },
+  {
+   "number": 8,
+   "cutoff": "2026-12-03",
+   "window_start": "2026-11-25",
+   "published_at": "2026-12-03T12:20:54Z",
+   "count": 27,
+   "recommended_count": 11,
+   "set_counts": {
+    "entrepreneurship": 12,
+    "ai_work": 12,
+    "orgs_inequality": 10
+   },
+   "category_counts": {
+    "preprint": 15,
+    "management_journal": 10,
+    "alert": 1,
+    "economics_journal": 1
+   },
+   "run_status": "success",
+   "run_errors": [],
+   "stats": {
+    "seen": 671,
+    "in_scope": 27,
+    "est_cost_usd": 0.269
+   }
   }
  ],
  "stats": {
-  "issue_count": 7,
-  "article_count": 225,
+  "issue_count": 8,
+  "article_count": 252,
   "source_count": 51
  }
 }
